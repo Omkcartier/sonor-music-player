@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sonor
+GenericName=Music Player
+Comment=Minimalist local music player with synced lyrics
+Exec=sonor %U
+Icon=sonor
+Terminal=false
+Categories=AudioVideo;Audio;Player;Music;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/opus;audio/mp4;audio/aac;audio/wav;audio/x-ms-wma;audio/x-wavpack;
+StartupNotify=true
